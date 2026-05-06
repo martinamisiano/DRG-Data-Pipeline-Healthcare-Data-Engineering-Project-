@@ -1,0 +1,6 @@
+
+pandas
+openpyxl
+jsonschema
+fastapi
+uvicorn
