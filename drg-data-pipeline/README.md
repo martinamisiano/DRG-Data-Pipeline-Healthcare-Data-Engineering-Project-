@@ -1,36 +1,36 @@
 
 # DRG Data Engineering Pipeline (Pro Version)
 
-## 🚀 Overview
+##  Overview
 Production-style data engineering pipeline for transforming hospital data into structured JSON compliant with DRG reporting standards.
 
-## 🧱 Architecture
+## Architecture
 - Extract: Excel ingestion
 - Transform: Data cleaning and normalization
 - Load: JSON output
 - Validation: JSON schema validation
 - API: FastAPI endpoint to serve processed data
 
-## 🛠 Tech Stack
+##  Tech Stack
 - Python
 - Pandas
 - FastAPI
 - Docker
 - JSON Schema
 
-## ▶️ Run locally
+##  Run locally
 ```bash
 pip install -r requirements.txt
 python src/pipeline.py
 ```
 
-## 🐳 Run with Docker
+##  Run with Docker
 ```bash
 docker build -t drg-pipeline .
 docker run drg-pipeline
 ```
 
-## 🌐 Run API
+##  Run API
 ```bash
 uvicorn api.main:app --reload
 ```
